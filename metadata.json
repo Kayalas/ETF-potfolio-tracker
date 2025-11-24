@@ -1,0 +1,5 @@
+{
+  "name": "VibeFolio",
+  "description": "A secure, responsive ETF portfolio tracking dashboard with real-time market simulation, sector analysis, and multi-portfolio management.",
+  "requestFramePermissions": []
+}
